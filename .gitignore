@@ -1,0 +1,15 @@
+# Binaries
+bin/
+server
+*.exe
+
+# Env
+.env
+
+# Test / coverage
+*.out
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp
